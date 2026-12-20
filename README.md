@@ -54,24 +54,24 @@ This repository tracks notable **SaaS payroll platforms** and **open-source HRMS
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source online accounting and payroll-ready platform for small businesses.** **GPL-3.0**, PHP/Laravel. Supports employee management, salary/expense tracking, and modular Payroll/HR apps with self-hosted data ownership.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars"/></a>  
   **The most complete open-source HRMS with payroll, taxation, and employee self-service.** **GPL-3.0**, Python/Frappe Framework. **13+ modules**: employee lifecycle, onboarding, leave, attendance with geolocation check-in/check-out, expense claims with multi-level approvals, performance management, and **payroll & taxation with salary structures and income tax slabs**. Integrates natively with ERPNext accounting.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Free standalone open-source HRMS with flat-cost hosting.** **LGPL-2.1**, Python/Django/PostgreSQL/SQLite. Includes salary structures, allowances, deductions, tax brackets, loans, payslips, and an employee self-service (ESS) portal for payslips, leave, and attendance.
 
-- **[OrangeHRM Starter](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OrangeHRM Starter](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Established free and open-source HRMS.** **GPL-3.0**, PHP/Symfony/MySQL. Core features include employee records (PIM), leave management, time and attendance, recruitment, performance, employee directory, and ESS (payroll requires Advanced/Enterprise or external integration).
 
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** <a href="https://github.com/euron-sde-team/euron-open-hrms/stargazers"><img src="https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** <a href="https://github.com/euron-sde-team/euron-open-hrms/stargazers"><img src="https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Security-engineered open-source multi-tenant HRMS with payroll in 24 countries.** **MIT licensed**, Python/Django/PostgreSQL. Multi-tenant from the ground up with KMS-wrapped per-workspace encryption, TOTP 2FA, and employee self-service for balances, requests, payslips, and documents.
 
-- **[JantaHR](https://github.com/devag7/jantahr)** <a href="https://github.com/devag7/jantahr/stargazers"><img src="https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white" alt="GitHub stars"/></a>  
+- **[JantaHR](https://github.com/devag7/jantahr)** <a href="https://github.com/devag7/jantahr/stargazers"><img src="https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source HR and payroll platform for India with statutory compliance and ESS.** **AGPL-3.0**, self-hostable on Supabase. Covers CTC salary structures, TDS (old/new regimes), PF, ESI, professional tax, LWF, and employee self-service on web and Android.
 
 ### 🧩 Additional Open-Source & Developer Options
