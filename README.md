@@ -22,35 +22,18 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Paycom Beti (Better Employee Transaction Interface)](https://www.paycom.com/)**  
-  **The category-defining employee-driven payroll tool.** **Beti guides employees to access, view, manage, troubleshoot, and approve their paycheck before payroll is submitted**—shifting error detection from retroactive correction to proactive prevention [citation:12]. **Employees resolve issues directly in the app and preview their pay to approve it before payroll submission** [citation:5]. **Forrester Consulting TEI study (June 2023)**: **90% reduction in time spent processing payroll** for a composite organization, with **2,600 hours gained back each year** for HR and accounting teams [citation:1]. **51% of employees said they would look for a new job if they experienced payroll errors** (Harris Poll/ Paycom survey) [citation:1]. **EY found 1 in 5 payrolls contain errors**, and the average payroll error costs **$291 to fix**—a 1,000-employee company could lose nearly **$1 million/year** to preventable issues [citation:1]. Best for organizations wanting to eliminate payroll errors by putting verification in employees' hands before payday.
-
-- **[Gusto](https://gusto.com/)**  
-  **Payroll-first HR with employee self-service.** **Month-to-month, cancel anytime**; unlimited payroll runs included. Positioned for SMBs wanting simple, automated payroll with employee access to pay stubs and tax documents.
-
-- **[Rippling](https://www.rippling.com/)**  
-  **Unified HR, IT, and Finance platform with payroll.** **Starting at $8 per user/month** for the core platform. Combines payroll with devices, apps, and benefits—managing employee data and pay in one system.
-
-- **[Paylocity](https://www.paylocity.com/)**  
-  **Mid-market HCM with employee self-service and payroll.** **Typical PEPM: mid-teens to low twenties** for 200–500 employees. **10–20% discounts common** for multi-year commitments.
-
-- **[ADP Workforce Now](https://www.adp.com/)**  
-  **Enterprise HCM with payroll and ESS.** **Base fee ~$160/month + ~$4/employee/month** (buyer-reported). Positioned for organizations wanting ADP's payroll infrastructure with employee self-service.
-
-- **[Dayforce (Ceridian)](https://www.dayforce.com/)**  
-  **Continuous payroll calculation with real-time visibility.** Positioned for organizations wanting payroll that calculates continuously rather than in batch runs.
-
-- **[Deel](https://www.deel.com/)**  
-  **Global payroll and contractor management.** **Deel HR Core: $5 per employee/month** includes worker profiles, org chart, and self-service. Positioned for companies with global teams.
-
-- **[Paycor](https://www.paycor.com/)**  
-  **Payroll and HR platform for SMBs.** Positioned for organizations wanting an integrated payroll and HR solution with employee self-service.
-
-- **[UKG Ready](https://www.ukg.com/)**  
-  **Unified HCM for small and mid-sized businesses.** Positioned for organizations wanting payroll, time, and HR in one platform.
-
-- **[OnPay](https://onpay.com/)**  
-  **Payroll and HR for small businesses.** Positioned for SMBs wanting simple, affordable payroll with employee self-service.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP Workforce Now](https://www.adp.com/)** | Enterprise HCM with payroll and ESS. Positioned for organizations wanting ADP's payroll infrastructure with employee self-service. | $23–$30/employee/mo (core, est.) + 10%–20% implementation fee | No free tier or free trial (guided sales demo only) | ~$120B–$123B market cap ($21.94B annual revenue) |
+| **[UKG Ready](https://www.ukg.com/)** | Unified HCM for small and mid-sized businesses. Positioned for organizations wanting payroll, time, and HR in one platform. | $21–$33/employee/mo (est.) + 20%–40% implementation fee | No free tier or free trial (guided sales demo only) | Tens of billions valuation (PE-backed by Hellman & Friedman & Blackstone) |
+| **[Deel](https://www.deel.com/)** | Global payroll and contractor management. Positioned for companies with global teams. | $5/user/mo (Deel HR); ~$29/employee/mo (Global Payroll); $49/contractor/mo | Free forever for Deel HR up to 200 employees (no free trial for paid Payroll/EOR tiers) | $17.3B valuation ($1.4B–$1.5B ARR) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and Finance platform with payroll. Combines payroll with devices, apps, and benefits. | Starts at $8/user/mo (core) + mandatory base fee (~$15+/user/mo with Payroll) | No free trial for HR/Payroll (14-day trial for standalone IT; up to 6-mo startup promo via VCs) | $16.8B valuation ($1B+ ARR) |
+| **[Dayforce (Ceridian)](https://www.dayforce.com/)** | Continuous payroll calculation with real-time visibility. Positioned for organizations wanting continuous payroll rather than batch runs. | ~$20–$35+/employee/mo (est. enterprise quote) | No free tier or free trial (guided sales demo only) | $12.3B acquisition valuation (~$1.63B TTM revenue) |
+| **[Paylocity](https://www.paylocity.com/)** | Mid-market HCM with employee self-service and payroll. 10–20% discounts common for multi-year commitments. | $15–$35+/employee/mo (est.; ~$30k/yr median minimum) | No free tier or free trial (guided sales demo only) | ~$9.1B–$9.5B market cap ($1.771B annual revenue) |
+| **[Gusto](https://gusto.com/)** | Payroll-first HR with employee self-service. Month-to-month, cancel anytime; unlimited payroll runs included. | Starts at $49/mo base + $6/person/mo (Simple/Solo) | Free account setup (no billing until first payroll run; no free trial for core payroll) | $9.3B valuation ($1B+ TTM revenue) |
+| **[Paycom Beti](https://www.paycom.com/)** | Category-defining employee-driven payroll tool. Guides employees to review, troubleshoot, and approve paychecks before submission. | $25–$36/employee/mo (est.) + 15%–30% implementation fee | No free tier or free trial (guided sales demo only) | ~$8B–$15B+ market cap ($1.7B–$1.8B+ annual revenue) |
+| **[Paycor](https://www.paycor.com/)** | Payroll and HR platform for SMBs. Integrated payroll and HR solution with employee self-service. | Starts at $99/mo base + PEPM (Basic, <50 employees) | No free tier or free trial (live product demo only) | $4.1B acquisition valuation by Paychex (~$726M–$733M annual revenue) |
+| **[OnPay](https://onpay.com/)** | Payroll and HR for small businesses. Simple, all-inclusive payroll with employee self-service. | $49/mo base + $6/person/mo (all-inclusive) | 30-day free trial (first month free, unlimited trial payrolls) | ~$27M–$100M+ est. ARR ($128M total funding) |
 
 ## Open-Source GitHub Projects
 
